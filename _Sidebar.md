@@ -14,6 +14,6 @@
    - [MEET UP](https://github.com/movie42/kiosk-frontend/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99#meet-up)
 ---
 ## 프론트 앤드
-- 컴포넌트 API
-- 스타일 규칙
+- [컴포넌트 API]()
+- [스타일 규칙]()
 
