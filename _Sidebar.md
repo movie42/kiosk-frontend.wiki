@@ -1,6 +1,5 @@
 ## 누구나 키오스크
 - [HOME](https://github.com/movie42/kiosk-frontend/wiki)
-- [누구나 키오스크]()
 - [개발 규칙](https://github.com/movie42/kiosk-frontend/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
    - [목차](https://github.com/movie42/kiosk-frontend/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99#%EB%AA%A9%EC%B0%A8)
    - [개요](https://github.com/movie42/kiosk-frontend/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99#%EA%B0%9C%EC%9A%94)
