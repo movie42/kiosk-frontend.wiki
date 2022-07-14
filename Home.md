@@ -6,7 +6,7 @@
 - 등록한 가게마다 상품을 등록하고 판매 할 수 있습니다. 
 - 고객의 주문 상태를 관리하여 가게의 혼잡한 상황을 최소화 할 수 있습니다.
 
-## [누구나 키오스크 바로 가기]()
+## [누구나 키오스크 바로 가기](https://www.everyonekiosk.com)
 
 ## 함께 하신 분들
 |                                          Frontend                                          |                                          Frontend                                          |                                          Backend                                           |                                          Backend                                           |
