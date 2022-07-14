@@ -7,3 +7,8 @@
 ## 프론트 앤드
 - [프론트 앤드 API](https://github.com/movie42/kiosk-frontend/wiki/프론트-앤드-API)
 
+---
+## 회의록
+- []()
+- []()
+- []()
