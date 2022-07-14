@@ -7,7 +7,8 @@
 ---
 ## 프론트 앤드
 - [프론트 앤드 API](https://github.com/movie42/kiosk-frontend/wiki/프론트-앤드-API)
-
+## 백 앤드
+- [로컬서버 세팅하기]()
 ---
 ## 회의록
 - [4월 10일](https://github.com/movie42/kiosk-frontend/wiki/4월-10일)
