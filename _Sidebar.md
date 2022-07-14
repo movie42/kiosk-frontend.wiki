@@ -10,5 +10,5 @@
 ---
 ## 회의록
 - [4월 10일](https://github.com/movie42/kiosk-frontend/wiki/4월-10일)
-- []()
-- []()
+- [4월 10일](https://github.com/movie42/kiosk-frontend/wiki/4월-10일)
+- [4월 10일](https://github.com/movie42/kiosk-frontend/wiki/4월-10일)
