@@ -10,6 +10,8 @@
 ## 백 앤드
 - [로컬 서버 세팅하기](https://github.com/movie42/kiosk-frontend/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 ---
+## 트러블슈팅
+---
 ## 회의록
 - [4월 10일](https://github.com/movie42/kiosk-frontend/wiki/4월-10일)
 - [4월 13일](https://github.com/movie42/kiosk-frontend/wiki/4월-13일)
