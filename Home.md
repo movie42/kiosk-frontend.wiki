@@ -15,6 +15,8 @@
 |                            [고현수](https://github.com/movie42)                            |                            [조서연](https://github.com/sycho09)                            |                           [정선교](https://github.com/tjsry0466)                           |                          [조민수](https://github.com/minsoo0715)                           |
 
 ## 프로젝트 구성
+![아키텍쳐](https://user-images.githubusercontent.com/44064122/180216037-ef4dd2b1-f34d-4991-a6f1-d975dcf01c6e.png)
 
 ### CI/CD 구조                    
+![CICD](https://user-images.githubusercontent.com/44064122/180216028-b3b92c65-478a-4d91-8fd4-296ba17ffcc6.png)
 
