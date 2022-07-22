@@ -1,22 +1,18 @@
-# 목차
 
-- [목차](#목차)
+
+- [🪝Hooks](#Hooks)
   - [useGetUserStateFromLocalStorage](#usegetuserstatefromlocalstorage)
-    - [API](#api)
-    - [예제](#예제)
   - [useImageUpload](#useimageupload)
-    - [API](#api-1)
-    - [예제](#예제-1)
   - [useModalHook](#usemodalhook)
-    - [예제](#예제-2)
   - [useRemoveUserInfoInLocalStorage](#useremoveuserinfoinlocalstorage)
   - [useSetUser](#usesetuser)
-    - [API](#api-2)
-- [유틸 함수](#유틸-함수)
+- [🛠유틸 함수](#유틸-함수)
   - [calculatePrice](#calculateprice)
   - [handleErrorMessage](#handleerrormessage)
   - [translateLocalCurrency](#translatelocalcurrency)
   - [translateOrderStateFromEngToKo](#translateorderstatefromengtoko)
+
+# 🪝Hooks
 
 ## useGetUserStateFromLocalStorage
 
@@ -160,7 +156,7 @@ const Example = (storeId: string) => {
 | :------: | :-------------------------------------: | :-----------------------: | :-----: |
 | setUser  | 유저 정보를 파라미터로 받는 함수입니다. | (user: UserState) => void |         |
 
-# 유틸 함수
+# 🛠유틸 함수
 
 ## calculatePrice
 
