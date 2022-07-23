@@ -8,7 +8,7 @@
 
 ## [누구나 키오스크 바로 가기](https://www.everyonekiosk.com)
 
-깃 저장소를 확인해보고 싶은가요?
+## 깃 저장소를 확인해보고 싶은가요?
 
 [프론트앤드](https://github.com/movie42/kiosk-frontend)  
 [백앤드](https://github.com/movie42/kiosk-backend)
