@@ -34,3 +34,4 @@
 - [11월 24일](https://github.com/movie42/kiosk-frontend/wiki/11월-24일)
 - [11월 27일](https://github.com/movie42/kiosk-frontend/wiki/11%EC%9B%94-27%EC%9D%BC)
 - [11월 29일](https://github.com/movie42/kiosk-frontend/wiki/11월-29일)
+- [12월 1일](https://github.com/movie42/kiosk-frontend/wiki/12월-1일)
